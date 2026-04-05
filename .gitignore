@@ -1,0 +1,14 @@
+.DS_Store
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+.ipynb_checkpoints/
+.env
+.env.local
+*.log
